@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Now</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;500;600;700&family=Bricolage+Grotesque:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">☀️ Weather Now</div>
+    <button class="units-btn">Units ▾</button>
+  </header>
+  <h1 class="title">How’s the sky looking today?</h1>
+  <div class="search-box">
+    <input type="text" placeholder="Search for a place…">
+    <button>Search</button>
+  </div>
+  <div class="layout">
+    <div class="left">
+      <section class="weather-card">
+        <div class="location">
+          <h2>Berlin, Germany</h2>
+          <p>Tuesday, Aug 5, 2025</p>
+        </div>
+        <img src="assets/images/icon-sunny.webp"width="170px">
+        <div class="temp">20°</div>
+      </section>
+      <div class="stats">
+        <div class="stat"><p>Feels Like</p><h3>18°</h3></div>
+        <div class="stat"><p>Humidity</p><h3>46%</h3></div>
+        <div class="stat"><p>Wind</p><h3>14 km/h</h3></div>
+        <div class="stat"><p>Precipitation</p><h3>0 mm</h3></div>
+      </div>
+      <section class="daily-forecast">
+        <div class="day"><p>Tue</p><img src="assets/images/icon-rain.webp"width="50px"><h3>20°</h3><span>14°</span></div>
+        <div class="day"><p>Wed</p><img src="assets/images/icon-drizzle.webp"width="50px"><h3>21°</h3><span>15°</span></div>
+        <div class="day"><p>Thu</p><img src="assets/images/icon-sunny.webp"width="50px"><h3>24°</h3><span>14°</span></div>
+        <div class="day"><p>Fri</p><img src="assets/images/icon-partly-cloudy.webp"width="50px"><h3>25°</h3><span>13°</span></div>
+        <div class="day"><p>Sat</p><img src="assets/images/icon-storm.webp"width="50px"><h3>21°</h3><span>15°</span></div>
+        <div class="day"><p>Sun</p><img src="assets/images/icon-snow.webp"width="50px"><h3>25°</h3><span>16°</span></div>
+        <div class="day"><p>Mon</p><img src="assets/images/icon-fog.webp"width="50px"><h3>24°</h3><span>15°</span></div>
+      </section>
+    </div>
+    <aside class="hourly">
+      <div class="hourly-header">
+        <h3>Hourly forecast</h3>
+        <select>
+          <option>Tuesday</option>
+          <option>Wednesday</option>
+        </select>
+      </div>
+      <ul>
+        <li><span>3 PM</span><span>20°</span></li>
+        <li><span>4 PM</span><span>20°</span></li>
+        <li><span>5 PM</span><span>20°</span></li>
+        <li><span>6 PM</span><span>19°</span></li>
+        <li><span>7 PM</span><span>18°</span></li>
+        <li><span>8 PM</span><span>18°</span></li>
+        <li><span>9 PM</span><span>17°</span></li>
+        <li><span>10 PM</span><span>17°</span></li>
+      </ul>
+    </aside>
+  </div>
+</body>
+</html>
